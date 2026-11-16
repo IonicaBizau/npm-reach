@@ -1,0 +1,27 @@
+{
+  "name": "npm-reach",
+  "version": "0.1.0",
+  "description": "Find who depends (directly or transitively) on an npm user's packages, and which companies use them. Generates Markdown + JSON reports.",
+  "type": "module",
+  "bin": {
+    "npm-reach": "bin/npm-reach.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "npm",
+    "dependents",
+    "reverse-dependencies",
+    "ecosystems",
+    "report"
+  ],
+  "license": "MIT"
+}

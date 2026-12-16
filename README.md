@@ -37,7 +37,7 @@ Then, run `npm-reach --help` to see what the CLI tool can do.
 
 ```
 $ npm-reach --help
-npm-reach 0.1.0
+npm-reach 1.0.0
 Find who depends, directly or transitively, on an npm user's packages, and
 which companies use them. Writes a Markdown report and a JSON report.
 

@@ -34,7 +34,19 @@
   ],
   "files": [
     "bin/",
-    "src/"
+    "app/",
+    "lib/",
+    "dist/",
+    "src/",
+    "scripts/",
+    "resources/",
+    "menu/",
+    "cli.js",
+    "index.js",
+    "index.d.ts",
+    "bloggify.js",
+    "bloggify.json",
+    "bloggify/"
   ],
   "blah": {
     "description": [

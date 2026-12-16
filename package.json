@@ -1,6 +1,6 @@
 {
   "name": "npm-reach",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Find who depends (directly or transitively) on an npm user's packages, and which companies use them.",
   "type": "module",
   "bin": {
@@ -76,14 +76,35 @@
       },
       {
         "table": {
-          "headers": ["Source", "Status"],
+          "headers": [
+            "Source",
+            "Status"
+          ],
           "rows": [
-            ["`registry.npmjs.org/-/_view/dependedUpon`", "removed (404)"],
-            ["`npmjs.com/browse/depended/<pkg>`", "blocked for scripts (403)"],
-            ["npm search `dependents` field", "a count only"],
-            ["deps.dev API", "counts only, and per version"],
-            ["**packages.ecosyste.ms** `dependent_packages`", "**a list**: packages whose *latest* version depends on yours (used here)"],
-            ["**repos.ecosyste.ms** usage", "GitHub repos, from manifests and lockfiles (used here)"]
+            [
+              "`registry.npmjs.org/-/_view/dependedUpon`",
+              "removed (404)"
+            ],
+            [
+              "`npmjs.com/browse/depended/<pkg>`",
+              "blocked for scripts (403)"
+            ],
+            [
+              "npm search `dependents` field",
+              "a count only"
+            ],
+            [
+              "deps.dev API",
+              "counts only, and per version"
+            ],
+            [
+              "**packages.ecosyste.ms** `dependent_packages`",
+              "**a list**: packages whose *latest* version depends on yours (used here)"
+            ],
+            [
+              "**repos.ecosyste.ms** usage",
+              "GitHub repos, from manifests and lockfiles (used here)"
+            ]
           ]
         }
       },
